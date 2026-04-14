@@ -1,0 +1,8 @@
+pybamm[plot,cite]
+numpy
+pandas
+matplotlib
+scipy
+h5py
+jupyter
+ipykernel
